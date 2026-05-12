@@ -1,0 +1,4 @@
+Email valide : mayeul.samba@uqar.ca
+Email invalide (extension manquante ou incorrecte) : test@domaine
+Email valide : autre@example.com
+Email invalide (extension manquante ou incorrecte) : invalid@.com

@@ -1,0 +1,4 @@
+mayeul.samba@uqar.ca
+test@domaine
+autre@example.com
+invalid@.com
